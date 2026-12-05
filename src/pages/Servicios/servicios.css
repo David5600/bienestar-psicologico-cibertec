@@ -1,0 +1,676 @@
+/* Estilos de Servicios. */
+
+/* Pie de página */
+:where(.pagina-servicios) .pie-de-pagina {
+  padding: 30px 7%;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.5fr;
+  gap: 30px;
+  background: #edf9ff;
+  color: #5e8297;
+}
+:where(.pagina-servicios) .pie-logo strong,
+:where(.pagina-servicios) .pie-logo span,
+:where(.pagina-servicios) .pie-logo small {
+  display: block;
+}
+:where(.pagina-servicios) .pie-logo strong {
+  color: #0878bd;
+  font-size: 20px;
+}
+:where(.pagina-servicios) .pie-logo span {
+  font-size: 10px;
+}
+:where(.pagina-servicios) .pie-logo small {
+  margin-top: 15px;
+}
+:where(.pagina-servicios) .pie-de-pagina h3 {
+  margin-bottom: 10px;
+  color: #316887;
+  font-size: 12px;
+}
+:where(.pagina-servicios) .pie-de-pagina a {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 10px;
+}
+:where(.pagina-servicios) .pie-de-pagina a:hover {
+  color: #158ac9;
+}
+:where(.pagina-servicios) .pie-derechos {
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+/* Logo y nombre del servicio */
+:where(.pagina-servicios) .marca {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+:where(.pagina-servicios) .logotipo-imagen {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: block;
+}
+:where(.pagina-servicios) .logotipo strong {
+  letter-spacing: 1px;
+  line-height: 1.1;
+}
+:where(.pagina-servicios) .logotipo small {
+  letter-spacing: 1.5px;
+  font-weight: bold;
+}
+:where(.pagina-servicios) .nombre-servicio {
+  padding-left: 16px;
+  border-left: 2px solid #cce8f7;
+  color: #4e7591;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+/* Pie de página */
+:where(.pagina-servicios) .pie-logo-imagen {
+  width: 34px;
+  height: 34px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  display: block;
+}
+:where(.pagina-servicios) .pie-derechos p {
+  margin-bottom: 6px;
+}
+:where(.pagina-servicios) .pie-derechos p a {
+  display: inline;
+  margin: 0;
+  font-size: inherit;
+}
+:where(.pagina-servicios) .pie-derechos span {
+  display: block;
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  :where(.pagina-servicios) .nombre-servicio {
+    display: none;
+  }
+}
+
+/* Banner */
+:where(.pagina-servicios) .banner {
+  min-height: 430px;
+  padding: 55px 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(120deg, #dff4ff 0%, #d3f0f3 55%, #e4f6ee 100%);
+}
+:where(.pagina-servicios) .banner::before,
+:where(.pagina-servicios) .banner::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(40px);
+  pointer-events: none;
+}
+:where(.pagina-servicios) .banner::before {
+  width: 320px;
+  height: 320px;
+  top: -120px;
+  left: 30%;
+  background: rgba(84, 190, 225, 0.35);
+  animation: deriva 14s ease-in-out infinite;
+}
+:where(.pagina-servicios) .banner::after {
+  width: 260px;
+  height: 260px;
+  bottom: -110px;
+  left: -60px;
+  background: rgba(85, 174, 176, 0.3);
+  animation: deriva 18s ease-in-out infinite reverse;
+}
+:where(.pagina-servicios) .banner-texto {
+  max-width: 540px;
+  position: relative;
+  z-index: 2;
+}
+:where(.pagina-servicios) .etiqueta {
+  padding: 7px 14px;
+  display: inline-block;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  color: #1685c4;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+:where(.pagina-servicios) .banner h1 {
+  margin: 12px 0 16px;
+  color: #14548d;
+  font-size: clamp(40px, 5.5vw, 62px);
+  line-height: 1.04;
+}
+:where(.pagina-servicios) .banner p {
+  max-width: 460px;
+  color: #3f6a88;
+  font-size: 17px;
+  line-height: 1.7;
+}
+:where(.pagina-servicios) .banner-botones {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+:where(.pagina-servicios) .boton-principal,
+:where(.pagina-servicios) .boton-secundario {
+  display: inline-block;
+  padding: 13px 26px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+:where(.pagina-servicios) .boton-principal {
+  color: #fff;
+  background: linear-gradient(90deg, #238cca, #36a4df);
+  box-shadow: 0 8px 20px rgba(36, 140, 202, 0.25);
+}
+:where(.pagina-servicios) .boton-principal:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(36, 140, 202, 0.35);
+}
+:where(.pagina-servicios) .boton-secundario {
+  color: #1884c3;
+  border: 1px solid #2d99d6;
+  background: rgba(255, 255, 255, 0.6);
+}
+:where(.pagina-servicios) .boton-secundario:hover {
+  color: #fff;
+  background: #2d99d6;
+}
+
+/* Ilustración */
+:where(.pagina-servicios) .ilustracion {
+  font-size: 16px;
+  width: 28em;
+  height: 22em;
+  position: relative;
+  flex-shrink: 0;
+  z-index: 2;
+}
+:where(.pagina-servicios) .nucleo,
+:where(.pagina-servicios) .onda {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+}
+:where(.pagina-servicios) .nucleo {
+  width: 6.5em;
+  height: 6.5em;
+  margin: -3.25em 0 0 -3.25em;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(
+    circle at 35% 30%,
+    #ffffff 0%,
+    #b6e6fa 40%,
+    #4fb0e0 100%
+  );
+  box-shadow: 0 0 50px rgba(54, 164, 223, 0.55);
+  color: #fff;
+  animation: latido-servicios 2.6s ease-in-out infinite;
+}
+:where(.pagina-servicios) .nucleo span {
+  font-size: 2.6em;
+  line-height: 1;
+}
+:where(.pagina-servicios) .onda {
+  width: 6.5em;
+  height: 6.5em;
+  margin: -3.25em 0 0 -3.25em;
+  border: 2px solid rgba(36, 141, 204, 0.4);
+  opacity: 0;
+  animation: onda-servicios 4.5s ease-out infinite;
+}
+:where(.pagina-servicios) .onda2 {
+  animation-delay: 2.2s;
+}
+:where(.pagina-servicios) .etiqueta-servicio {
+  position: absolute;
+  padding: 0.75em 1.2em 0.75em 2.3em;
+  border-radius: 2em;
+  background: #fff;
+  color: #1a6fa8;
+  font-size: 0.82em;
+  font-weight: bold;
+  white-space: nowrap;
+  box-shadow: 0 10px 25px rgba(33, 120, 170, 0.2);
+  transition:
+    box-shadow 0.3s,
+    color 0.3s;
+  animation: flotar-servicios 5s ease-in-out infinite;
+}
+:where(.pagina-servicios) .etiqueta-servicio::before {
+  content: "";
+  width: 0.8em;
+  height: 0.8em;
+  position: absolute;
+  left: 1.1em;
+  top: 50%;
+  margin-top: -0.4em;
+  border-radius: 50%;
+  background: var(--color, #36a4df);
+}
+:where(.pagina-servicios) .etiqueta-servicio:hover {
+  color: #0b4f86;
+  box-shadow: 0 14px 30px rgba(33, 120, 170, 0.35);
+}
+:where(.pagina-servicios) .etiqueta1 {
+  top: 0;
+  left: 1em;
+  --color: #36a4df;
+}
+:where(.pagina-servicios) .etiqueta2 {
+  top: 2.2em;
+  right: -1em;
+  --color: #55aeb0;
+  animation-delay: 0.7s;
+}
+:where(.pagina-servicios) .etiqueta3 {
+  top: 7.6em;
+  left: -1.6em;
+  --color: #6cc6a8;
+  animation-delay: 1.4s;
+}
+:where(.pagina-servicios) .etiqueta4 {
+  top: 10.4em;
+  right: -2.2em;
+  --color: #248dcc;
+  animation-delay: 2.1s;
+}
+:where(.pagina-servicios) .etiqueta5 {
+  bottom: 2.6em;
+  left: 0.6em;
+  --color: #7fb7e6;
+  animation-delay: 2.8s;
+}
+:where(.pagina-servicios) .etiqueta6 {
+  bottom: 0;
+  right: 1.2em;
+  --color: #4aa6a0;
+  animation-delay: 3.5s;
+}
+
+/* Servicios */
+:where(.pagina-servicios) .seccion-servicios {
+  width: 92%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 55px 0 70px;
+}
+:where(.pagina-servicios) .lista-servicios {
+  display: grid;
+  gap: 28px;
+}
+:where(.pagina-servicios) .servicio {
+  padding: 34px;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 38px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #cce8f7;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(33, 120, 170, 0.06);
+}
+:where(.pagina-servicios) .servicio::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #238cca, #36a4df, #55aeb0);
+}
+:where(.pagina-servicios) .servicio.invertido .servicio-texto {
+  order: 2;
+}
+:where(.pagina-servicios) .servicio-texto h2 {
+  margin-bottom: 14px;
+  color: #13578e;
+  font-size: clamp(24px, 3vw, 30px);
+}
+:where(.pagina-servicios) .servicio-descripcion {
+  margin-bottom: 20px;
+  color: #4e7591;
+  font-size: 14px;
+  line-height: 1.75;
+}
+:where(.pagina-servicios) .servicio-texto h3 {
+  margin-bottom: 10px;
+  color: #24618a;
+  font-size: 15px;
+}
+:where(.pagina-servicios) .beneficios {
+  margin-bottom: 24px;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+:where(.pagina-servicios) .beneficios li {
+  padding: 9px 12px 9px 38px;
+  position: relative;
+  border-radius: 9px;
+  background: #f1faff;
+  color: #35637e;
+  font-size: 13px;
+  line-height: 1.5;
+  transition:
+    transform 0.25s,
+    background 0.25s;
+}
+:where(.pagina-servicios) .beneficios li::before {
+  content: "✓";
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  left: 11px;
+  top: 9px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e1f7ec;
+  color: #27a66a;
+  font-size: 11px;
+  font-weight: bold;
+}
+:where(.pagina-servicios) .beneficios li:hover {
+  transform: translateX(5px);
+  background: #e6f6fd;
+}
+
+/* Carrusel */
+:where(.pagina-servicios) .carrusel {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  background: #e9f7fc;
+  box-shadow: 0 10px 28px rgba(33, 120, 170, 0.14);
+}
+:where(.pagina-servicios) .carrusel-pista {
+  height: 100%;
+  display: flex;
+  transition: transform 0.7s cubic-bezier(0.65, 0, 0.25, 1);
+}
+:where(.pagina-servicios) .carrusel-diapositiva {
+  min-width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+:where(.pagina-servicios) .carrusel-fondo {
+  position: absolute;
+  inset: -20px;
+  background-size: cover;
+  background-position: center;
+  filter: blur(18px) saturate(1.1);
+  opacity: 0.55;
+}
+:where(.pagina-servicios) .carrusel-diapositiva img {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: block;
+  object-fit: contain;
+  padding: 14px;
+}
+:where(.pagina-servicios) .carrusel-anterior,
+:where(.pagina-servicios) .carrusel-siguiente {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  top: 50%;
+  margin-top: -20px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: #1884c3;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(33, 120, 170, 0.25);
+  opacity: 0;
+  transition:
+    opacity 0.3s,
+    transform 0.3s,
+    background 0.3s,
+    color 0.3s;
+}
+:where(.pagina-servicios) .carrusel-anterior {
+  left: 12px;
+}
+:where(.pagina-servicios) .carrusel-siguiente {
+  right: 12px;
+}
+:where(.pagina-servicios) .carrusel:hover .carrusel-anterior,
+:where(.pagina-servicios) .carrusel:hover .carrusel-siguiente,
+:where(.pagina-servicios) .carrusel:focus-within .carrusel-anterior,
+:where(.pagina-servicios) .carrusel:focus-within .carrusel-siguiente {
+  opacity: 1;
+}
+:where(.pagina-servicios) .carrusel-anterior:hover,
+:where(.pagina-servicios) .carrusel-siguiente:hover {
+  background: #248dcc;
+  color: #fff;
+  transform: scale(1.1);
+}
+:where(.pagina-servicios) .carrusel-puntos {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+:where(.pagina-servicios) .carrusel-punto {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 9px;
+  background: rgba(36, 141, 204, 0.35);
+  cursor: pointer;
+  transition:
+    width 0.3s,
+    background 0.3s;
+}
+:where(.pagina-servicios) .carrusel-punto[aria-current="true"] {
+  width: 26px;
+  background: #248dcc;
+}
+:where(.pagina-servicios) .carrusel-progreso {
+  height: 4px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(36, 141, 204, 0.12);
+}
+:where(.pagina-servicios) .carrusel-progreso i {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transform-origin: left;
+  background: linear-gradient(90deg, #238cca, #55c1d0);
+  animation: progreso 4.5s linear forwards;
+}
+:where(.pagina-servicios) .carrusel:hover .carrusel-progreso i,
+:where(.pagina-servicios) .carrusel:focus-within .carrusel-progreso i {
+  animation-play-state: paused;
+}
+:where(.pagina-servicios) .barra {
+  animation: entrar-arriba 0.7s ease backwards;
+}
+:where(.pagina-servicios) .banner-texto {
+  animation: entrar-izquierda 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s
+    backwards;
+}
+:where(.pagina-servicios) .ilustracion {
+  animation: entrar-derecha 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s backwards;
+}
+:where(.pagina-servicios) .pie-de-pagina {
+  animation: entrar-abajo 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+@supports (animation-timeline: view()) {
+  :where(.pagina-servicios) .pie-de-pagina {
+    animation: entrar-abajo linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 55%;
+  }
+}
+
+/* Aparición de cada servicio */
+:where(.pagina-servicios) .revelar {
+  opacity: 0;
+  transition:
+    opacity 0.9s,
+    translate 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+:where(.pagina-servicios) .revelar.desde-izquierda {
+  translate: -80px 0;
+}
+:where(.pagina-servicios) .revelar.desde-derecha {
+  translate: 80px 0;
+}
+:where(.pagina-servicios) .revelar.visible {
+  opacity: 1;
+  translate: 0 0;
+}
+:where(.pagina-servicios) .servicio-imagenes.revelar {
+  transition-delay: 0.15s;
+}
+
+@media (max-width: 900px) {
+  :where(.pagina-servicios) .barra {
+    padding: 0 4%;
+  }
+  :where(.pagina-servicios) .menu {
+    gap: 5px;
+  }
+  :where(.pagina-servicios) .menu a {
+    padding: 8px;
+  }
+  :where(.pagina-servicios) .banner {
+    padding: 45px 6%;
+  }
+  :where(.pagina-servicios) .ilustracion {
+    font-size: 11px;
+  }
+  :where(.pagina-servicios) .servicio {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px;
+  }
+  :where(.pagina-servicios) .servicio.invertido .servicio-texto {
+    order: 0;
+  }
+  :where(.pagina-servicios) .pie-de-pagina {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  :where(.pagina-servicios) .barra {
+    min-height: 70px;
+    padding: 12px 15px;
+    flex-wrap: wrap;
+  }
+  :where(.pagina-servicios) .menu {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  :where(.pagina-servicios) .banner {
+    text-align: center;
+    padding: 40px 20px;
+  }
+  :where(.pagina-servicios) .banner p {
+    margin: 0 auto;
+  }
+  :where(.pagina-servicios) .banner-botones {
+    justify-content: center;
+  }
+  :where(.pagina-servicios) .ilustracion {
+    display: none;
+  }
+  :where(.pagina-servicios) .carrusel-anterior,
+  :where(.pagina-servicios) .carrusel-siguiente {
+    opacity: 1;
+  }
+  :where(.pagina-servicios) .pie-de-pagina {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(.pagina-servicios) *,
+  :where(.pagina-servicios) *::before,
+  :where(.pagina-servicios) *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  :where(.pagina-servicios) .revelar {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@media (max-width: 480px) {
+  :where(.pagina-servicios) .banner {
+    min-height: 480px;
+  }
+}
+
+@keyframes flotar-servicios {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes latido-servicios {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes onda-servicios {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(3.6);
+    opacity: 0;
+  }
+}
