@@ -2,11 +2,11 @@
 
 export const CONTACTO = {
   telefono: "999 123 456",
-  telefonoHref: "tel:+51999123456",
-  correo: "bienestar.psicologico@cibertec.edu.pe",
-  correoHref: "mailto:bienestar.psicologico@cibertec.edu.pe",
+  telefonoHref: "tel:+51987654321",
+  correo: "bienestar.psicologico.peru@cibertec.edu.pe",
+  correoHref: "mailto:bienestar.psicologico.peru@cibertec.edu.pe",
   whatsapp:
-    "https://wa.me/51999123456?text=Hola%20Cibertec%2C%20quiero%20consultar%20por%20una%20cita%20con%20Bienestar%20Psicol%C3%B3gico.",
+    "https://wa.me/51987654321?text=Hola%20Cibertec%2C%20quiero%20consultar%20por%20una%20cita%20con%20Bienestar%20Psicol%C3%B3gico.",
   horario: "Lun - Sáb: 9:00 a 19:00",
   mapaIncrustado:
     "https://www.google.com/maps?q=Cibertec+Lima+Centro,+Lima,+Peru&output=embed",
