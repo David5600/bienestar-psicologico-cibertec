@@ -1,51 +1,82 @@
-# Bienestar Psicológico · Cibertec Lima Centro (React)
+# Bienestar Psicológico | Cibertec Lima Centro
 
-Migración del sitio original en HTML/CSS/JS a **React + Vite + React Router**.
+Plataforma web de bienestar psicológico desarrollada como proyecto académico. Ofrece información sobre servicios de orientación, profesionales y solicitudes de citas mediante una interfaz interactiva y adaptable.
 
-## Comandos (pnpm)
+El proyecto original fue desarrollado con HTML, CSS y JavaScript, y posteriormente migrado a **React + Vite + React Router**.
+
+> Proyecto académico de frontend. No cuenta con backend ni base de datos; las funcionalidades son demostrativas.
+
+## Tecnologías
+
+- React
+- Vite
+- JavaScript
+- React Router
+- CSS
+- pnpm
+
+## Instalación y ejecución
+
+Requisitos: Node.js y pnpm.
 
 ```bash
-pnpm install     # instala las dependencias (respeta pnpm-lock.yaml)
-pnpm dev         # servidor de desarrollo
-pnpm lint        # revisión con ESLint
-pnpm build       # compilación de producción (carpeta dist/)
-pnpm preview     # prueba local de la compilación
+pnpm install
+pnpm dev
 ```
 
-## Rutas
+Otros comandos disponibles:
 
-| Ruta          | Página                                          |
-| ------------- | ----------------------------------------------- |
-| `/`           | Inicio                                          |
-| `/servicios`  | Servicios (admite anclas: `#manejo-del-estres`) |
-| `/psicologos` | Psicólogos                                      |
-| `/reserva`    | Reserva (admite `?servicio=` y `?psicologo=`)   |
-
-Cualquier otra ruta redirige a Inicio.
-
-## Estructura
-
+```bash
+pnpm lint
+pnpm build
+pnpm preview
 ```
-public/imagenes/        Imágenes del proyecto (mismas rutas que el original)
+
+## Rutas de navegación
+
+| Ruta | Página |
+|---|---|
+| `/` | Inicio |
+| `/servicios` | Servicios |
+| `/psicologos` | Psicólogos |
+| `/reserva` | Reserva |
+
+La página de servicios admite navegación mediante anclas, y la página de reserva recibe parámetros de servicio y psicólogo mediante la URL.
+
+Las rutas desconocidas redirigen al inicio.
+
+## Estructura del proyecto
+
+```text
+public/
+└── imagenes/
+
 src/
-  App.jsx               Rutas
-  main.jsx              Punto de entrada (BrowserRouter)
-  index.css             Estilos globales (importa styles/)
-  styles/               base.css (reset, cabecera, pie) y animaciones.css
-  components/
-    layout/             Cabecera, Pie, Pagina (estructura común), ScrollARuta
-    ui/                 Banner, Revelar, Ventana (modal), Desplegables, Contador…
-  data/                 Psicólogos, servicios, contacto y textos (fuente única)
-  hooks/                useVisible, useContador, useFalloImagen
-  utils/                Fechas, iconos y preferencia de movimiento
-  pages/
-    Inicio/  Servicios/  Psicologos/  Reserva/   (cada una con su CSS)
+├── App.jsx
+├── main.jsx
+├── index.css
+├── styles/
+├── components/
+│   ├── layout/
+│   └── ui/
+├── data/
+├── hooks/
+├── utils/
+└── pages/
+    ├── Inicio/
+    ├── Servicios/
+    ├── Psicologos/
+    └── Reserva/
 ```
 
-## Estilos
+## Organización de estilos
 
-Los estilos de cada página están **aislados** con `:where(.pagina-<nombre>)`, porque
-en el sitio original varias hojas definían las mismas clases con valores distintos
-(`.banner`, `.ventana`, `.onda`…) y en una aplicación de una sola página chocarían.
-`:where()` no aumenta la especificidad, así que la cascada se mantiene igual que
-en el original.
+Los estilos de cada página están aislados mediante `:where(.pagina-<nombre>)`.
+
+Esto evita conflictos entre clases compartidas que originalmente tenían diferentes definiciones en las hojas de estilo.
+
+El uso de `:where()` permite mantener una especificidad baja y conservar el comportamiento de la cascada CSS.
+
+## Autoría
+
+Proyecto académico desarrollado en Cibertec Lima Centro.
