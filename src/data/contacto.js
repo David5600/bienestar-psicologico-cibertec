@@ -1,7 +1,7 @@
 /* Datos de contacto y ubicación de la sede (usados en pie de página, Inicio y Reserva). */
 
 export const CONTACTO = {
-  telefono: "999 123 456",
+  telefono: "987654321",
   telefonoHref: "tel:+51987654321",
   correo: "bienestar.psicologico.peru@cibertec.edu.pe",
   correoHref: "mailto:bienestar.psicologico.peru@cibertec.edu.pe",
